@@ -1,0 +1,197 @@
+.progress-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+.sidebar-card {
+    padding: var(--spacing-md);
+}
+
+.sidebar-card .card-title {
+    margin-bottom: var(--spacing-md);
+}
+
+/* Bar Chart */
+.progress-chart {
+    display: flex;
+    gap: var(--spacing-lg);
+    align-items: flex-end;
+}
+
+.bar-chart {
+    display: flex;
+    gap: var(--spacing-xs);
+    height: 80px;
+    flex: 1;
+    align-items: flex-end;
+}
+
+.bar-wrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-xs);
+}
+
+.bar {
+    width: 100%;
+    max-width: 20px;
+    background: linear-gradient(180deg, var(--accent-cyan), var(--accent-purple));
+    border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+    transition: height 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+}
+
+.bar::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 50%;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.2), transparent);
+    border-radius: inherit;
+}
+
+.bar-label {
+    font-size: 0.6rem;
+    color: var(--text-muted);
+}
+
+.progress-percentage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+}
+
+.percentage-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--accent-cyan);
+}
+
+.percentage-label {
+    font-size: 0.6rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Habits List */
+.habits-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.habits-list.small-list {
+    gap: var(--spacing-sm);
+}
+
+.habit-list-item {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-xs) 0;
+    transition: all var(--transition-fast);
+}
+
+.habit-list-item:hover {
+    padding-left: var(--spacing-xs);
+}
+
+.habit-rank {
+    font-size: 0.65rem;
+    color: var(--text-muted);
+    width: 16px;
+}
+
+.habit-list-item .habit-name {
+    flex: 1;
+    font-size: 0.7rem;
+    color: var(--text-secondary);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.habit-progress {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.progress-bar.small {
+    width: 50px;
+    height: 4px;
+}
+
+.progress-text {
+    font-size: 0.6rem;
+    color: var(--text-muted);
+    min-width: 28px;
+    text-align: right;
+}
+
+.habit-completed {
+    font-size: 0.65rem;
+    color: var(--text-muted);
+    padding: 2px 6px;
+    background: var(--bg-secondary);
+    border-radius: var(--radius-sm);
+}
+
+/* Pathways */
+.pathways-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+}
+
+.pathways-header {
+    display: grid;
+    grid-template-columns: 1fr 80px 80px;
+    gap: var(--spacing-sm);
+    padding-bottom: var(--spacing-xs);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.pathway-col {
+    font-size: 0.55rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    text-align: center;
+}
+
+.pathway-item {
+    display: grid;
+    grid-template-columns: 1fr 80px 80px;
+    gap: var(--spacing-sm);
+    align-items: center;
+    padding: var(--spacing-xs) 0;
+    transition: all var(--transition-fast);
+}
+
+.pathway-item:hover {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.pathway-name {
+    font-size: 0.7rem;
+    color: var(--text-secondary);
+}
+
+.pathway-value {
+    font-size: 0.75rem;
+    color: var(--text-primary);
+    text-align: center;
+    font-weight: 500;
+}
+
+.pathway-value.longest {
+    color: var(--accent-yellow);
+}
